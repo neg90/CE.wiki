@@ -1,0 +1,1 @@
+- El icono + no cambia de color al pasar el mouse
