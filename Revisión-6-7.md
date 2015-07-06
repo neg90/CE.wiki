@@ -2,3 +2,4 @@ Bug Encontrados :
 
 - El root puede cambiar sus datos desde el crud, pero nos desde la pestaña "mis datos"
 - Desp de eliminar alguna entidad no hay paginacion.
+- En el el filtro empresa (calculo que en todos) si envió el pedido sin cargar lleva al /listar, debería llevar listar la pagina 1
