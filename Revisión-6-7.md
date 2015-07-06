@@ -4,3 +4,4 @@ Bug Encontrados :
 - Desp de eliminar alguna entidad no hay paginacion.
 - En el el filtro empresa (calculo que en todos) si envió el pedido sin cargar lleva al /listar, debería llevar listar la pagina 1
 - Revisar los for de los filtros recorren mas items de lo debido, calculo que es en controlador.
+- Cuando se modifican los contactos de una empresa, no se alerta al usuario.
