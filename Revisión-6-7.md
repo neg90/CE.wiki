@@ -11,3 +11,4 @@ Bug Encontrados :
 - No funcionan los checkbox.
 - Esta fea la paginacion 
 - Los listados no estan ordenados por algun criterio.
+- El icono + no cambia de color al pasar el mouse
