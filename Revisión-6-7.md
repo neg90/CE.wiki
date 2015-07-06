@@ -6,4 +6,5 @@ Bug Encontrados :
 - Revisar los for de los filtros recorren mas items de lo debido, calculo que es en controlador.
 - Cuando se modifican los contactos de una empresa, no se alerta al usuario.
 - Alcanza un solo adjunto en correo?
+- Max mb de adjunto?
 - Falta todos los permisos.
