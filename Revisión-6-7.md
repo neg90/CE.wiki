@@ -9,3 +9,4 @@ Bug Encontrados :
 - Max mb de adjunto?
 - Falta todos los permisos.
 - No funcionan los checkbox.
+- ta fea la paginacion 
