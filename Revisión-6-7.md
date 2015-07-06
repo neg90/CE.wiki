@@ -8,3 +8,4 @@ Bug Encontrados :
 - Alcanza un solo adjunto en correo?
 - Max mb de adjunto?
 - Falta todos los permisos.
+- No funcionan los checkbox.
