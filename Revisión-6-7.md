@@ -13,3 +13,4 @@ Bug Encontrados :
 - Los listados no estan ordenados por algun criterio.
 - El icono + no cambia de color al pasar el mouse
 - Cuando se da de alta una empresa y se selecciona un medidor, no se le asigna el numero de usuario automaticamente.[SOLUCIONADO]
+- Si se elimina la empresa en el informe de correos no aparece desp.
