@@ -9,11 +9,10 @@ Bug Encontrados :
 - No funcionan los checkbox.[SOLUCIONADO]
 - Esta fea la paginacion [SOLUCIONADO]
 - Cuando se da de alta una empresa y se selecciona un medidor, no se le asigna el numero de usuario automaticamente.[SOLUCIONADO]
-- Abonado, excel , correo no tiene permisos específicos, igualmente hay fallas en permisos hijos (otra vez sera.)
 - Si se elimina la empresa en el informe de correos no aparece desp.
 - Paginacion en contacto se rompio.[SOLUCIONADO]
 - Activo en abonado falta.
 - En contacto y abonado el activo en las lisas aparece como si o no nada mas.
 - filtros vacios explotan.
 - En la vista detalle de empresa los contactos aparecen para todas las emprsas los mismos.
-- En roles cambiar empresas por Asociados y socios por Contactos. Además agregar permisos para excel y asociados. -DIJO VIR, CARETA -
+- En roles cambiar empresas por Asociados y socios por Contactos. Además agregar permisos para excel, correo y asociados. -DIJO VIR QUE LO HACÍAS VOS, CARETA -
