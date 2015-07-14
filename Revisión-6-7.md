@@ -15,3 +15,4 @@ Bug Encontrados :
 - Activo en abonado falta.
 - En contacto y abonado el activo en las lisas aparece como si o no nada mas.
 - filtros vacios explotan.
+- En la vista detalle de empresa los contactos aparecen para todas las emprsas los mismos.
