@@ -14,6 +14,6 @@ Bug Encontrados :
 - Activo en abonado falta.[SOLUCIONADO]
 - En contacto y abonado el activo en las lisas aparece como si o no nada mas.[SOLUCIONADO]
 - filtros vacios explotan.
-- En la vista detalle de empresa los contactos aparecen para todas las emprsas los mismos.
+- En la vista detalle de empresa los contactos aparecen para todas las emprsas los mismos.[SOLUCIONADO]
 - En roles cambiar empresas por Asociados y socios por Contactos. Además agregar permisos para excel, correo y asociados. -DIJO VIR QUE LO HACÍAS VOS, CARETA -[SOLUCIONADO]
-- Faltan vistas de Roles
+- Faltan vistas de Roles[SOLUCIONADO]
