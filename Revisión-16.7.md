@@ -27,3 +27,4 @@ Bug Encontrados :
 - Fotter explotado (entidades)
 - Explota entidades en PDF
 - Posibles faltas de ortografía , revisar :package:  
+- Los botones sig y ant en Paginacion tan crecidos JAJAJAJAJA
