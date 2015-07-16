@@ -25,3 +25,4 @@ Bug Encontrados :
 - Ajax sin UTF-8 
 - Explota utf-8 en listas y modificar [SOLUCIONADO] " |raw en twig o html_entities_decode en php "
 - Fotter explotado (entidades)
+- Explota entidades en PDF
