@@ -13,7 +13,9 @@ Bug Encontrados :
 - Paginacion en contacto se rompio.[SOLUCIONADO]
 - Activo en abonado falta.[SOLUCIONADO]
 - En contacto y abonado el activo en las lisas aparece como si o no nada mas.[SOLUCIONADO]
-- filtros vacios explotan.
+- filtros vacios explotan.[SOLUCIONADO]
 - En la vista detalle de empresa los contactos aparecen para todas las emprsas los mismos.[SOLUCIONADO]
 - En roles cambiar empresas por Asociados y socios por Contactos. Además agregar permisos para excel, correo y asociados. -DIJO VIR QUE LO HACÍAS VOS, CARETA -[SOLUCIONADO]
 - Faltan vistas de Roles[SOLUCIONADO]
+- Cambiar TODOS los lugares donde aparezca 'empresa' por ASOCIADO. Sólo los labels, cero complicaciones.
+
