@@ -26,3 +26,4 @@ Bug Encontrados :
 - Explota utf-8 en listas y modificar [SOLUCIONADO] " |raw en twig o html_entities_decode en php "
 - Fotter explotado (entidades)
 - Explota entidades en PDF
+- Posibles faltas de ortografía , revisar :package:  
