@@ -23,5 +23,5 @@ Bug Encontrados :
 - Si pone numero de usuario en asociado lo mando a lista empresas
 - Cuando vas a modificar ASOCIAU no muestra color verde sobre los botones medidor y abonado
 - Ajax sin UTF-8 
-- Explota utf-8 en listas y modificar [SOLUCIONADO] ( | raw en twig o html_entities_decode en php)
+- Explota utf-8 en listas y modificar [SOLUCIONADO] " |raw en twig o html_entities_decode en php "
 - Fotter explotado (entidades)
