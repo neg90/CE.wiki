@@ -20,7 +20,7 @@ Bug Encontrados :
 - Cambiar TODOS los lugares donde aparezca 'empresa' por ASOCIADO. Sólo los labels, cero complicaciones.[SOLUCIONADO]
 - Faltan permisos de abonado [SOLUCIONADO]
 - JQ sin internet no funciona
-- Si pone numero de usuario en asociado lo mando a lista empresas
+- Si pone numero de usuario en asociado lo mando a lista empresas [SOLUCIONADO]
 - Cuando vas a modificar ASOCIAU no muestra color verde sobre los botones medidor y abonado
 - Ajax sin UTF-8 
 - Explota utf-8 en listas y modificar [SOLUCIONADO] " |raw en twig o html_entities_decode en php "
